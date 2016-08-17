@@ -1,4 +1,3 @@
-# YARP-ROS tutorial case: Reading YARP devices from ROS
 
 ```
 [general]
