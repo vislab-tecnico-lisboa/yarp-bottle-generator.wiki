@@ -1,5 +1,5 @@
 
-```
+```INI
 [general]
 output_name = /motors_inertial_port
 to_ros = true
