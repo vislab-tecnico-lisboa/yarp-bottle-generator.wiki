@@ -29,7 +29,7 @@ float64 angle
 ```
 from a ROS topic, converting the message into a YARP Bottle that commands a motor of the fakebot robot (The [yarp_bottle_generator_ros_examples repository](https://github.com/vislab-tecnico-lisboa/yarp_bottle_generator_ros_examples) explains how to run the fakerobot).
 
-```
+```C++
 #include <iostream>
 #include <yarp/os/all.h>
 #include <math.h>
@@ -83,7 +83,7 @@ int main(int argc, char *argv[]) {
   return 0;
 }
 ```
-The generated program reads the joint and angle values from the topic `/fakebot_motor_control_ros`, then sending the command `set pos joint angle` to the RPC YARP port `/fakebot/motor_rpc:i`.  The main differences with respect to [YARP-ROS tutorial](https://github.com/vislab-tecnico-lisboa/yarp-bottle-generator/wiki/YARP-ROS-tutorial-case:-Reading-YARP-devices-from-ROS) are:
+The generated program shown above reads the joint and angle values from the topic `/fakebot_motor_control_ros`, then sending the command `set pos joint angle` to the RPC YARP port `/fakebot/motor_rpc:i`.  The main differences with respect to [YARP-ROS tutorial](https://github.com/vislab-tecnico-lisboa/yarp-bottle-generator/wiki/YARP-ROS-tutorial-case:-Reading-YARP-devices-from-ROS) are:
 
 * The general section has the flags `to_ros = false` and `from_ros_topics = true`.
 * No converter function applied to the hub (`function = none`)
