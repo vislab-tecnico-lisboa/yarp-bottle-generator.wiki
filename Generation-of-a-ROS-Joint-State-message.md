@@ -1,4 +1,4 @@
-In the previous examples we connected toy applications (YARP motor interfaces) with ROS, allowing to control a fake robot and read motors connected to a control board. As in the tutorial example [YARP-ROS]() we aim at sending a group of the motor encoder readings (implemented as a YARP interface), but in difference, we sent the encoder values to the ROS topic that represents the current state of the robot (`/joint_states`).
+In the previous examples we connected toy applications (YARP motor interfaces) with ROS, allowing to control a fake robot and read motors connected to a control board. As in the tutorial example [YARP-ROS](https://github.com/vislab-tecnico-lisboa/yarp-bottle-generator/wiki/YARP-ROS-tutorial-case:-Reading-YARP-devices-from-ROS) we aim at sending a group of the motor encoder readings (implemented as a YARP interface), but in difference, we sent the encoder values to the ROS topic that represents the current state of the robot (`/joint_states`).
 ```INI
 [general]
 output_name = /vizzy_head/joint_states
