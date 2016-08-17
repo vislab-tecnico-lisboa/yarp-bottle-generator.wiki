@@ -1,5 +1,5 @@
 # Welcome to the yarp-bottle-generator wiki!
-Here you find all the use-cases of the software developed at this repository:
+Here you find the main use-cases of the software developed at this repository:
 
 1. [YARP-ROS tutorial case](https://github.com/vislab-tecnico-lisboa/yarp-bottle-generator/wiki/YARP-ROS-tutorial-case:-Reading-YARP-devices-from-ROS): Reading YARP devices from ROS
 2. ROS-YARP tutorial case: Controlling YARP devices from ROS
