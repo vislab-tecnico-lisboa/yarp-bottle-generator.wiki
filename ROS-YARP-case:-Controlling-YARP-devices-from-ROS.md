@@ -1,5 +1,5 @@
 The following configuration file:
-```
+```INI
 [general]
 output_name = /fakebot/motor/rpc:i
 to_ros = false
