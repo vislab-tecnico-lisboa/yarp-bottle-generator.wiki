@@ -1,4 +1,4 @@
-```
+```INI
 [general]
 output_name = /iKinGazeCtrl/xd:i
 to_ros = false
