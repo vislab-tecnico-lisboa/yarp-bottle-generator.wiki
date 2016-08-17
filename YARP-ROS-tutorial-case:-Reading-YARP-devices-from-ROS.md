@@ -33,7 +33,7 @@ float64[] inertial
 float64[] encoders
 ```
 The generated C++ is as follows:
-```
+```C++
 #include <iostream>
 #include <yarp/os/all.h>
 #include <math.h>
